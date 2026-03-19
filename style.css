@@ -1,0 +1,98 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial;
+}
+
+body{
+  background:#5a1e3d;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.wrapper{
+  background:#5a1841;
+  padding:30px;
+  border-radius:20px;
+}
+
+.card{
+  background:#752b56;
+  width:280px;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.5);
+  position: relative;
+  
+}
+
+.card:hover{
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* FOTO */
+.profile{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+  margin-bottom:10px;
+  position: relative;
+  top: -10px;
+}
+
+/* TEXT */
+.bio{
+  font-size:12px;
+  color:#ccc;
+  margin-bottom:15px;
+}
+
+/* BUTTON */
+.btn{
+  display:block;
+  background:#ff5bb0;
+  color:white;
+  padding:10px;
+  margin:6px 0;
+  border-radius:6px;
+  text-decoration:none;
+}
+
+.btn:hover{
+  background:#ff7cdc;
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+.red{
+  background:#d54cff;
+}
+
+/* VIDEO */
+.video{
+  width:100%;
+  height:150px;
+  margin-top:10px;
+  border-radius:10px;
+}
+
+/* CAPTION */
+.caption{
+  font-size:12px;
+  margin-top:5px;
+}
+
+.caption2{
+  font-size:11px;
+  color:#aaa;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
